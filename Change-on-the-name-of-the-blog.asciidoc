@@ -1,6 +1,7 @@
 # See the changes:
 
 Line 4: import { PUBLIC_APP_NAME } from '$env/static/public'; ✅ Added
+
 Line 24: <a href="/">{PUBLIC_APP_NAME}</a> ✅ Changed from "UserApp"
 
 
