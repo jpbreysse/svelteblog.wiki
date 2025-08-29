@@ -1,4 +1,4 @@
-# See the changes:
+# See the changes: + layout
 
 Line 4: import { PUBLIC_APP_NAME } from '$env/static/public'; ✅ Added
 
